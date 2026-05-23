@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Camera App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+        
+        <div class="controls">
+            <button id="switch-camera" class="btn-secondary">🔄</button>
+            <button id="snap" class="btn-primary">📸</button>
+            <a id="download" class="btn-success" style="display:none;">Saqlash</a>
+        </div>
+        
+        <div class="filters">
+            <button onclick="applyFilter('none')">Original</button>
+            <button onclick="applyFilter('grayscale(100%)')">B/W</button>
+            <button onclick="applyFilter('sepia(100%)')">Sepia</button>
+            <button onclick="applyFilter('brightness(1.5)')">Yorqin</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
